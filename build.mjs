@@ -31,6 +31,7 @@ const PUBLIC_ORIGIN = process.env.PUBLIC_ORIGIN || 'https://test.leadsplease.com
 // Files / dirs to copy verbatim from project root → dist/
 const STATIC_ENTRIES = [
   'index.html',
+  'features',
   '_astro',
   'og-image.svg',
   'manifest.json',
@@ -120,7 +121,7 @@ async function rewriteForBasePath() {
   }
   console.log(`  rewriting URLs with BASE_PATH=${BASE_PATH}`);
 
-  for (const rel of ['index.html', 'manual/index.html']) {
+  for (const rel of ['index.html', 'manual/index.html', 'features/index.html']) {
     const file = path.join(DIST, rel);
     try {
       const src = await fs.readFile(file, 'utf-8');
