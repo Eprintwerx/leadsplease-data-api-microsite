@@ -37,6 +37,7 @@ const PAGES = [
   'new-mover-data-api',
   'mailing-list-data-for-lob',
   'geo-targeting',
+  'apartment-building-mailing-list-api',
 ];
 
 const STATIC_ENTRIES = [
