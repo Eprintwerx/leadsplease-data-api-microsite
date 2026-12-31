@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mailing List Data API for Lob and Direct Mail APIs | LeadsPlease</title>
+<meta name="description" content="What data API works with Lob? How to build a mailing list by API, match the address fields, and send each person a postcard or letter, with a Python example." />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<link rel="icon" href="https://www.leadsplease.com/favicon.ico" />
+<link rel="canonical" href="https://www.leadsplease.com/data-api/mailing-list-data-for-lob" />
+<meta property="og:site_name" content="LeadsPlease" /><meta property="og:type" content="article" />
+<meta property="og:title" content="What data API works with Lob?" /><meta property="og:description" content="What data API works with Lob? How to build a mailing list by API, match the address fields, and send each person a postcard or letter, with a Python example." /><meta property="og:url" content="https://www.leadsplease.com/data-api/mailing-list-data-for-lob" />
+<meta name="twitter:card" content="summary" /><meta name="twitter:title" content="What data API works with Lob?" /><meta name="twitter:description" content="What data API works with Lob? How to build a mailing list by API, match the address fields, and send each person a postcard or letter, with a Python example." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;800&display=optional" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "What data API works with Lob?", "description": "What data API works with Lob? How to build a mailing list by API, match the address fields, and send each person a postcard or letter, with a Python example.", "url": "https://www.leadsplease.com/data-api/mailing-list-data-for-lob", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "LeadsPlease", "url": "https://www.leadsplease.com", "logo": "https://www.leadsplease.com/data-api/logo.png"}, "publisher": {"@type": "Organization", "name": "LeadsPlease", "url": "https://www.leadsplease.com", "logo": "https://www.leadsplease.com/data-api/logo.png"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What data API works with Lob?", "acceptedAnswer": {"@type": "Answer", "text": "Any data API that returns names and postal addresses can work with Lob, because Lob prints and mails to the addresses you send it. LeadsPlease supplies those addresses: choose an area and an audience, order the list by API, and pass each row to Lob as the recipient. The same method works with other print and mail APIs that accept an address."}}, {"@type": "Question", "name": "How do the two APIs fit together?", "acceptedAnswer": {"@type": "Answer", "text": "LeadsPlease finds the people. Search, count, price and order the list. You get a CSV file. One row for each person, with a name and address. Lob prints and mails. Send one request for each row, or upload the file to a campaign."}}, {"@type": "Question", "name": "What does the code look like?", "acceptedAnswer": {"@type": "Answer", "text": "This Python example takes a finished LeadsPlease list and creates one Lob postcard for each row. Start with test keys on both sides. LeadsPlease Test lists contain sample data. The download address comes from GET /api/v1/lists/{listId}/status when the list is complete. See the API manual and Lob’s documentation."}}, {"@type": "Question", "name": "Does Lob sell mailing lists?", "acceptedAnswer": {"@type": "Answer", "text": "Lob’s developer guides ask you to supply a recipient with each piece, or to upload your own audience file. Its help center also mentions purchased audiences, so ask Lob what it offers today. With a data API you choose the audience yourself, inside your own software."}}, {"@type": "Question", "name": "Who should I mail?", "acceptedAnswer": {"@type": "Answer", "text": "New movers in your service area, every week. How to get new movers by API. Only new people each time. Repeat the same order next month and the list leaves out everyone you have already bought. Homes around a location, growing the radius until it holds the number you want. How geographic targeting works. People planning to move, sell, buy or renovate, using intent data. See all six types. Lob is a trademark of its owner. LeadsPlease is not affiliated with Lob. Lob details are from its public help pages on December 31, 2026."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LeadsPlease", "item": "https://www.leadsplease.com/"}, {"@type": "ListItem", "position": 2, "name": "Data API", "item": "https://www.leadsplease.com/data-api/"}, {"@type": "ListItem", "position": 3, "name": "What data API works with Lob?", "item": "https://www.leadsplease.com/data-api/mailing-list-data-for-lob"}]}]}</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TXZ6RL');</script>
+<script src="https://leadsplease-navbar.s3.us-east-1.amazonaws.com/leadsplease-navbar.js" defer></script>
+<link rel="stylesheet" href="/pages.css" />
+</head>
+<body>
+<leadsplease-navbar base="https://www.leadsplease.com"></leadsplease-navbar>
+<main>
+<p class="crumb"><a href="/?tab=overview">Data API</a> &rsaquo; Answers</p>
+<h1>What data API works with Lob?</h1>
+<div class="answer"><p>Any data API that returns names and postal addresses can work with Lob, because Lob prints and mails to the addresses you send it. LeadsPlease supplies those addresses: choose an area and an audience, order the list by API, and pass each row to Lob as the recipient. The same method works with other print and mail APIs that accept an address.</p></div>
+<p><a class="btn" href="https://affiliates.leadsplease.com/signup">Create a free Test account</a> <a href="/features">See every feature</a></p>
+<section><h2>How do the two APIs fit together?</h2><ol><li><strong>LeadsPlease finds the people.</strong> Search, count, price and order the list.</li><li><strong>You get a CSV file.</strong> One row for each person, with a name and address.</li><li><strong>Lob prints and mails.</strong> Send one request for each row, or upload the file to a campaign.</li></ol></section>
+<section><h2>Which address fields match?</h2><div class="wide"><table><thead><tr><th scope="col">Lob field</th><th scope="col">LeadsPlease column</th></tr></thead><tbody><tr><th scope="row"><code>name</code></th><td><code>PERSONFIRSTNAME</code> and <code>PERSONLASTNAME</code></td></tr><tr><th scope="row"><code>address_line1</code></th><td><code>fulladdressline1</code></td></tr><tr><th scope="row"><code>address_line2</code></th><td><code>fulladdressline2</code></td></tr><tr><th scope="row"><code>address_city</code></th><td><code>cityname</code></td></tr><tr><th scope="row"><code>address_state</code></th><td><code>stateabbr</code></td></tr><tr><th scope="row"><code>address_zip</code></th><td><code>zipcode</code></td></tr></tbody></table></div></section>
+<section><h2>What does the code look like?</h2><p>This Python example takes a finished LeadsPlease list and creates one Lob postcard for each row. Start with test keys on both sides. LeadsPlease Test lists contain sample data.</p><pre><code>import csv, io, requests
+
+def to_lob(row):
+    return {
+        "name": f'{row["PERSONFIRSTNAME"]} {row["PERSONLASTNAME"]}'.strip(),
+        "address_line1": row["fulladdressline1"],
+        "address_line2": row["fulladdressline2"],
+        "address_city": row["cityname"],
+        "address_state": row["stateabbr"],
+        "address_zip": row["zipcode"],
+    }
+
+def mail_list(download_url, lob_test_key, front, back):
+    file = requests.get(download_url, timeout=60)
+    file.raise_for_status()
+    for row in csv.DictReader(io.StringIO(file.text)):
+        card = requests.post(
+            "https://api.lob.com/v1/postcards",
+            auth=(lob_test_key, ""),
+            headers={"Idempotency-Key": f'spring-mailing-{row["addressid"]}'},
+            json={"to": to_lob(row), "front": front, "back": back,
+                  "size": "4x6", "use_type": "marketing"},
+            timeout=30,
+        )
+        card.raise_for_status()</code></pre><p>The download address comes from <code>GET /api/v1/lists/{listId}/status</code> when the list is complete. See <a href="/manual">the API manual</a> and <a href="https://docs.lob.com/">Lob&rsquo;s documentation</a>.</p></section>
+<section><h2>Does Lob sell mailing lists?</h2><p>Lob&rsquo;s developer guides ask you to supply a recipient with each piece, or to upload your own audience file. Its help center also mentions purchased audiences, so ask Lob what it offers today. With a data API you choose the audience yourself, inside your own software.</p></section>
+<section><h2>Who should I mail?</h2><ul><li><strong>New movers</strong> in your service area, every week. <a href="/new-mover-data-api">How to get new movers by API</a>.</li><li><strong>Only new people each time.</strong> Repeat the same order next month and the list leaves out everyone you have already bought.</li><li><strong>Homes around a location</strong>, growing the radius until it holds the number you want. <a href="/geo-targeting">How geographic targeting works</a>.</li><li><strong>People planning to move, sell, buy or renovate</strong>, using intent data. <a href="/features">See all six types</a>.</li></ul><p class="note">Lob is a trademark of its owner. LeadsPlease is not affiliated with Lob. Lob details are from its public help pages on December 31, 2026.</p></section>
+<section><h2>More answers</h2><ul class="more"><li><a href="/license-consumer-data">Where can I license US consumer data?</a></li><li><a href="/best-consumer-data-apis">What are the best consumer data APIs?</a></li><li><a href="/new-mover-data-api">How do I get new mover data by API?</a></li><li><a href="/geo-targeting">How do I target direct mail by radius, map area or carrier route?</a></li></ul></section>
+<p class="note">Written by LeadsPlease. Last updated December 31, 2026.</p>
+<div class="end"><h2>Try it yourself</h2><p>Create a free Test account and run your first count today. No credit card and no call needed.</p><a class="btn" href="https://affiliates.leadsplease.com/signup">Create a free Test account</a> <a href="/?tab=prices">See prices</a></div>
+</main>
+<script>
+      // The sign-up link says which site brought this visitor (ChatGPT, Google, ...) and which page they were on.
+      // Only a site name and our own page path are passed on. If anything fails, the link stays as it is.
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search), from = q.get('utm_source') || '', campaign = q.get('utm_campaign') || '';
+          if (!from && document.referrer) from = new URL(document.referrer).hostname;
+          var add = new URLSearchParams();
+          if (from) add.set('from', from.slice(0, 80));
+          if (campaign) add.set('campaign', campaign.slice(0, 80));
+          add.set('page', location.pathname.slice(0, 120));
+          document.querySelectorAll('a[href="https://affiliates.leadsplease.com/signup"]').forEach(function (a) { a.href += '?' + add; });
+        } catch (e) { /* the plain link still works */ }
+      })();
+    </script>
+</body>
+</html>

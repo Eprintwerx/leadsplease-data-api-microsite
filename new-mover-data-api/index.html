@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>New Mover Data API: How to Get New Movers by API | LeadsPlease</title>
+<meta name="description" content="How to get US new mover data by API: the request to send, filters such as move distance and home value, weekly deliveries, and new movers versus new homeowners." />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<link rel="icon" href="https://www.leadsplease.com/favicon.ico" />
+<link rel="canonical" href="https://www.leadsplease.com/data-api/new-mover-data-api" />
+<meta property="og:site_name" content="LeadsPlease" /><meta property="og:type" content="article" />
+<meta property="og:title" content="How do I get new mover data by API?" /><meta property="og:description" content="How to get US new mover data by API: the request to send, filters such as move distance and home value, weekly deliveries, and new movers versus new homeowners." /><meta property="og:url" content="https://www.leadsplease.com/data-api/new-mover-data-api" />
+<meta name="twitter:card" content="summary" /><meta name="twitter:title" content="How do I get new mover data by API?" /><meta name="twitter:description" content="How to get US new mover data by API: the request to send, filters such as move distance and home value, weekly deliveries, and new movers versus new homeowners." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;800&display=optional" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How do I get new mover data by API?", "description": "How to get US new mover data by API: the request to send, filters such as move distance and home value, weekly deliveries, and new movers versus new homeowners.", "url": "https://www.leadsplease.com/data-api/new-mover-data-api", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "LeadsPlease", "url": "https://www.leadsplease.com", "logo": "https://www.leadsplease.com/data-api/logo.png"}, "publisher": {"@type": "Organization", "name": "LeadsPlease", "url": "https://www.leadsplease.com", "logo": "https://www.leadsplease.com/data-api/logo.png"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I get new mover data by API?", "acceptedAnswer": {"@type": "Answer", "text": "To get new mover data by API, create a free LeadsPlease Test account, send a search with the list type newmover and the places you serve, check the count, then order. You get a file of names and new addresses, with email or phone where you ask for them. New mover data is refreshed weekly, and a subscription can send only the new arrivals."}}, {"@type": "Question", "name": "What does a new mover API request look like?", "acceptedAnswer": {"@type": "Answer", "text": "Sign in, save a search, then count it. Counting is free. To order, send the search id and a quantity to POST /api/v1/lists, then collect the CSV file when it is ready. The API manual has every step."}}, {"@type": "Question", "name": "How can I filter new movers?", "acceptedAnswer": {"@type": "Answer", "text": "The move: how far they moved, the region they moved from, and whether they changed type of home. The home: dwelling type, home value and year built. The person: age and gender, plus the median household income of the area. Freshness: the date the record was loaded, so you can take only the latest. The place: ZIP, city, county, state, radius or an area you draw."}}, {"@type": "Question", "name": "How do I get only the new movers each week?", "acceptedAnswer": {"@type": "Answer", "text": "Save your search and create a subscription. We email you a file when newly loaded records match, and never send the same record twice. You choose the places and filters once."}}, {"@type": "Question", "name": "Which other companies offer new mover data by API?", "acceptedAnswer": {"@type": "Answer", "text": "Melissa has new mover count and look-up requests by ZIP, city, radius or shape, with a move date filter. Focus USA has a new mover API and a data license with daily, weekly or monthly updates. Faraday offers weekly lists of movers in your area, ranked by how likely each is to buy from you. From each company’s own pages on December 31, 2026."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LeadsPlease", "item": "https://www.leadsplease.com/"}, {"@type": "ListItem", "position": 2, "name": "Data API", "item": "https://www.leadsplease.com/data-api/"}, {"@type": "ListItem", "position": 3, "name": "How do I get new mover data by API?", "item": "https://www.leadsplease.com/data-api/new-mover-data-api"}]}]}</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TXZ6RL');</script>
+<script src="https://leadsplease-navbar.s3.us-east-1.amazonaws.com/leadsplease-navbar.js" defer></script>
+<link rel="stylesheet" href="/pages.css" />
+</head>
+<body>
+<leadsplease-navbar base="https://www.leadsplease.com"></leadsplease-navbar>
+<main>
+<p class="crumb"><a href="/?tab=overview">Data API</a> &rsaquo; Answers</p>
+<h1>How do I get new mover data by API?</h1>
+<div class="answer"><p>To get new mover data by API, create a free LeadsPlease Test account, send a search with the list type newmover and the places you serve, check the count, then order. You get a file of names and new addresses, with email or phone where you ask for them. New mover data is refreshed weekly, and a subscription can send only the new arrivals.</p></div>
+<p><a class="btn" href="https://affiliates.leadsplease.com/signup">Create a free Test account</a> <a href="/features">See every feature</a></p>
+<section><h2>What does a new mover API request look like?</h2><p>Sign in, save a search, then count it. Counting is free.</p><pre><code>POST /api/v1/criteria
+{
+  "listType": "newmover",
+  "geoCriteriaType": "manual",
+  "contactDataPoints": ["direct_mail"],
+  "geos": [{ "name": "85251", "type": "zip" }]
+}
+
+GET /api/v1/count/{searchCriteriaId}</code></pre><p>To order, send the search id and a quantity to <code>POST /api/v1/lists</code>, then collect the CSV file when it is ready. <a href="/manual">The API manual has every step</a>.</p></section>
+<section><h2>How can I filter new movers?</h2><ul><li><strong>The move:</strong> how far they moved, the region they moved from, and whether they changed type of home.</li><li><strong>The home:</strong> dwelling type, home value and year built.</li><li><strong>The person:</strong> age and gender, plus the median household income of the area.</li><li><strong>Freshness:</strong> the date the record was loaded, so you can take only the latest.</li><li><strong>The place:</strong> ZIP, city, county, state, radius or an area you draw.</li></ul></section>
+<section><h2>What is the difference between new movers, new homeowners and pre-movers?</h2><div class="wide"><table><thead><tr><th scope="col">Audience</th><th scope="col">Who they are</th><th scope="col">In the API</th><th scope="col">Good for</th></tr></thead><tbody><tr><th scope="row">New movers</th><td>People who recently changed address, owners and renters</td><td><code>newmover</code></td><td>Local services, dentists, gyms, restaurants, churches</td></tr><tr><th scope="row">New homeowners</th><td>People who recently bought a home</td><td><code>newhomeowner</code></td><td>Insurance, home services, furniture, security</td></tr><tr><th scope="row">Planning to move</th><td>People who have not moved yet but show signs that they will</td><td>Consumer list with <code>intent_to_move_score</code></td><td>Real estate agents, moving companies, mortgage lenders</td></tr></tbody></table></div></section>
+<section><h2>How do I get only the new movers each week?</h2><p>Save your search and create a subscription. We email you a file when newly loaded records match, and never send the same record twice. You choose the places and filters once.</p></section>
+<section><h2>Which other companies offer new mover data by API?</h2><ul><li><a href="https://developer.melissa.com/apis/data-retriever/newmovers">Melissa</a> has new mover count and look-up requests by ZIP, city, radius or shape, with a move date filter.</li><li><a href="https://www.focus-usa.com/new-mover-api/">Focus USA</a> has a new mover API and a data license with daily, weekly or monthly updates.</li><li><a href="https://faraday.ai/changelog/2026-10-29-new-mover-data">Faraday</a> offers weekly lists of movers in your area, ranked by how likely each is to buy from you.</li></ul><p class="note">From each company&rsquo;s own pages on December 31, 2026.</p></section>
+<section><h2>More answers</h2><ul class="more"><li><a href="/license-consumer-data">Where can I license US consumer data?</a></li><li><a href="/best-consumer-data-apis">What are the best consumer data APIs?</a></li><li><a href="/mailing-list-data-for-lob">What data API works with Lob?</a></li><li><a href="/geo-targeting">How do I target direct mail by radius, map area or carrier route?</a></li></ul></section>
+<p class="note">Written by LeadsPlease. Last updated December 31, 2026.</p>
+<div class="end"><h2>Try it yourself</h2><p>Create a free Test account and run your first count today. No credit card and no call needed.</p><a class="btn" href="https://affiliates.leadsplease.com/signup">Create a free Test account</a> <a href="/?tab=prices">See prices</a></div>
+</main>
+<script>
+      // The sign-up link says which site brought this visitor (ChatGPT, Google, ...) and which page they were on.
+      // Only a site name and our own page path are passed on. If anything fails, the link stays as it is.
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search), from = q.get('utm_source') || '', campaign = q.get('utm_campaign') || '';
+          if (!from && document.referrer) from = new URL(document.referrer).hostname;
+          var add = new URLSearchParams();
+          if (from) add.set('from', from.slice(0, 80));
+          if (campaign) add.set('campaign', campaign.slice(0, 80));
+          add.set('page', location.pathname.slice(0, 120));
+          document.querySelectorAll('a[href="https://affiliates.leadsplease.com/signup"]').forEach(function (a) { a.href += '?' + add; });
+        } catch (e) { /* the plain link still works */ }
+      })();
+    </script>
+</body>
+</html>

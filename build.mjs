@@ -29,9 +29,21 @@ const BASE_PATH = (process.env.BASE_PATH || '').replace(/\/+$/, ''); // trim tra
 const PUBLIC_ORIGIN = process.env.PUBLIC_ORIGIN || 'https://test.leadsplease.com';
 
 // Files / dirs to copy verbatim from project root → dist/
+// Plain pages, each a folder with its own index.html.
+const PAGES = [
+  'features',
+  'license-consumer-data',
+  'best-consumer-data-apis',
+  'new-mover-data-api',
+  'mailing-list-data-for-lob',
+  'geo-targeting',
+];
+
 const STATIC_ENTRIES = [
   'index.html',
-  'features',
+  ...PAGES,
+  'pages.css',
+  'logo.png',
   '_astro',
   'og-image.svg',
   'manifest.json',
@@ -121,7 +133,7 @@ async function rewriteForBasePath() {
   }
   console.log(`  rewriting URLs with BASE_PATH=${BASE_PATH}`);
 
-  for (const rel of ['index.html', 'manual/index.html', 'features/index.html']) {
+  for (const rel of ['index.html', 'manual/index.html', ...PAGES.map((page) => `${page}/index.html`)]) {
     const file = path.join(DIST, rel);
     try {
       const src = await fs.readFile(file, 'utf-8');

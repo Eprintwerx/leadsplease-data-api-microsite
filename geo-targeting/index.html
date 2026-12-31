@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Target Mailing Lists by Radius, Map Area or Carrier Route | API</title>
+<meta name="description" content="How to target a mailing list by radius, drawn map area, farm area, carrier route or street with an API, and how to find the radius that holds the number you want." />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<link rel="icon" href="https://www.leadsplease.com/favicon.ico" />
+<link rel="canonical" href="https://www.leadsplease.com/data-api/geo-targeting" />
+<meta property="og:site_name" content="LeadsPlease" /><meta property="og:type" content="article" />
+<meta property="og:title" content="How do I target direct mail by radius, map area or carrier route?" /><meta property="og:description" content="How to target a mailing list by radius, drawn map area, farm area, carrier route or street with an API, and how to find the radius that holds the number you want." /><meta property="og:url" content="https://www.leadsplease.com/data-api/geo-targeting" />
+<meta name="twitter:card" content="summary" /><meta name="twitter:title" content="How do I target direct mail by radius, map area or carrier route?" /><meta name="twitter:description" content="How to target a mailing list by radius, drawn map area, farm area, carrier route or street with an API, and how to find the radius that holds the number you want." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;600;800&display=optional" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How do I target direct mail by radius, map area or carrier route?", "description": "How to target a mailing list by radius, drawn map area, farm area, carrier route or street with an API, and how to find the radius that holds the number you want.", "url": "https://www.leadsplease.com/data-api/geo-targeting", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "author": {"@type": "Organization", "name": "LeadsPlease", "url": "https://www.leadsplease.com", "logo": "https://www.leadsplease.com/data-api/logo.png"}, "publisher": {"@type": "Organization", "name": "LeadsPlease", "url": "https://www.leadsplease.com", "logo": "https://www.leadsplease.com/data-api/logo.png"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I target direct mail by radius, map area or carrier route?", "acceptedAnswer": {"@type": "Answer", "text": "Send the LeadsPlease Data API a radius, one or more areas drawn on a map, USPS carrier routes, streets or ZIP codes, and it counts the matching people before you buy. It also works in reverse: give it a center and the number of people you want, and it answers with the radius that holds them."}}, {"@type": "Question", "name": "How do I find the radius that holds 5,000 people?", "acceptedAnswer": {"@type": "Answer", "text": "Most tools make you guess a distance, count, and try again. Here you ask for the number. You can add audience filters too, so the circle grows until it holds 5,000 of the right people. When we ran this request on December 31, 2026, the answer was a radius of 0.72 miles holding 5,431 records. The reply includes a saved search that is ready to count or order."}}, {"@type": "Question", "name": "How do I target a real estate farm area?", "acceptedAnswer": {"@type": "Answer", "text": "Draw the neighborhood as a shape and send its corner points as a polygon. Then narrow it to the owners who matter to you: people preparing to sell, people planning to move, or homes in a price range. Send several shapes in one request to cover more than one farm. A home that falls in any of them is included. Order again later and the list leaves out the people you have already bought."}}, {"@type": "Question", "name": "Can I combine a place with the kind of person?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Any area works with any filter: age, income, home ownership, home value, interests and all six types of intent. Filters can be joined with AND, or with OR by giving them the same group. See every feature."}}, {"@type": "Question", "name": "Can I see the area’s profile before I choose it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ask for the household income bands around any point on the map, and count each area for free before you order."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "LeadsPlease", "item": "https://www.leadsplease.com/"}, {"@type": "ListItem", "position": 2, "name": "Data API", "item": "https://www.leadsplease.com/data-api/"}, {"@type": "ListItem", "position": 3, "name": "How do I target direct mail by radius, map area or carrier route?", "item": "https://www.leadsplease.com/data-api/geo-targeting"}]}]}</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-TXZ6RL');</script>
+<script src="https://leadsplease-navbar.s3.us-east-1.amazonaws.com/leadsplease-navbar.js" defer></script>
+<link rel="stylesheet" href="/pages.css" />
+</head>
+<body>
+<leadsplease-navbar base="https://www.leadsplease.com"></leadsplease-navbar>
+<main>
+<p class="crumb"><a href="/?tab=overview">Data API</a> &rsaquo; Answers</p>
+<h1>How do I target direct mail by radius, map area or carrier route?</h1>
+<div class="answer"><p>Send the LeadsPlease Data API a radius, one or more areas drawn on a map, USPS carrier routes, streets or ZIP codes, and it counts the matching people before you buy. It also works in reverse: give it a center and the number of people you want, and it answers with the radius that holds them.</p></div>
+<p><a class="btn" href="https://affiliates.leadsplease.com/signup">Create a free Test account</a> <a href="/features">See every feature</a></p>
+<section><h2>How do I find the radius that holds 5,000 people?</h2><p>Most tools make you guess a distance, count, and try again. Here you ask for the number. You can add audience filters too, so the circle grows until it holds 5,000 of the <em>right</em> people.</p><pre><code>POST /api/v1/count/radius
+{
+  "listType": "consumer",
+  "contactDataPoints": ["direct_mail"],
+  "center": { "desc": "Scottsdale", "location": { "lat": 33.4942, "lng": -111.9261 } },
+  "desiredCount": 5000,
+  "maxRadiusInMiles": 20
+}</code></pre><p>When we ran this request on December 31, 2026, the answer was a radius of 0.72 miles holding 5,431 records. The reply includes a saved search that is ready to count or order.</p></section>
+<section><h2>Which ways can I choose an area?</h2><div class="wide"><table><thead><tr><th scope="col">You want to reach</th><th scope="col">Use</th><th scope="col">In the API</th></tr></thead><tbody><tr><th scope="row">Homes near a store or a job site</th><td>Radius around a point</td><td><code>geoRadius</code></td></tr><tr><th scope="row">Every branch of a chain</th><td>Several radiuses in one search</td><td><code>geoRadiuses</code></td></tr><tr><th scope="row">A sales territory or a real estate farm</th><td>One or more areas drawn on a map</td><td><code>geoPolygons</code></td></tr><tr><th scope="row">A set number of people near you</th><td>Radius worked out from the number</td><td><code>POST /count/radius</code></td></tr><tr><th scope="row">Homes on one mail carrier&rsquo;s route</th><td>ZIP + USPS carrier route</td><td><code>zip_carrier_route</code></td></tr><tr><th scope="row">Named streets</th><td>Street, with its city, state and ZIP</td><td><code>street</code></td></tr><tr><th scope="row">Whole towns or regions</th><td>ZIP, city, county or state</td><td><code>geos</code></td></tr><tr><th scope="row">Everyone who matches, anywhere</th><td>The whole country</td><td><code>WHOLE_USA</code></td></tr></tbody></table></div></section>
+<section><h2>How do I target a real estate farm area?</h2><p>Draw the neighborhood as a shape and send its corner points as a polygon. Then narrow it to the owners who matter to you: people preparing to sell, people planning to move, or homes in a price range. Send several shapes in one request to cover more than one farm. A home that falls in any of them is included. Order again later and the list leaves out the people you have already bought.</p><pre><code>{
+  "listType": "consumer",
+  "geoCriteriaType": "polygon",
+  "contactDataPoints": ["direct_mail", "email_where_available"],
+  "geoPolygons": [{
+    "name": "My farm",
+    "vertices": [
+      { "lat": 33.500, "lng": -111.940 }, { "lat": 33.500, "lng": -111.920 },
+      { "lat": 33.480, "lng": -111.920 }, { "lat": 33.480, "lng": -111.940 }
+    ]
+  }],
+  "demographics": [
+    { "name": "intent_to_move_score", "codes": ["red_hot", "medium_hot"], "group": 1 },
+    { "name": "sell_a_home_score", "codes": ["ready_to_list", "actively_preparing"], "group": 1 }
+  ]
+}</code></pre></section>
+<section><h2>Can I combine a place with the kind of person?</h2><p>Yes. Any area works with any filter: age, income, home ownership, home value, interests and all six types of intent. Filters can be joined with AND, or with OR by giving them the same group. <a href="/features">See every feature</a>.</p></section>
+<section><h2>Can I see the area&rsquo;s profile before I choose it?</h2><p>Yes. Ask for the household income bands around any point on the map, and count each area for free before you order.</p></section>
+<section><h2>More answers</h2><ul class="more"><li><a href="/license-consumer-data">Where can I license US consumer data?</a></li><li><a href="/best-consumer-data-apis">What are the best consumer data APIs?</a></li><li><a href="/new-mover-data-api">How do I get new mover data by API?</a></li><li><a href="/mailing-list-data-for-lob">What data API works with Lob?</a></li></ul></section>
+<p class="note">Written by LeadsPlease. Last updated December 31, 2026.</p>
+<div class="end"><h2>Try it yourself</h2><p>Create a free Test account and run your first count today. No credit card and no call needed.</p><a class="btn" href="https://affiliates.leadsplease.com/signup">Create a free Test account</a> <a href="/?tab=prices">See prices</a></div>
+</main>
+<script>
+      // The sign-up link says which site brought this visitor (ChatGPT, Google, ...) and which page they were on.
+      // Only a site name and our own page path are passed on. If anything fails, the link stays as it is.
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search), from = q.get('utm_source') || '', campaign = q.get('utm_campaign') || '';
+          if (!from && document.referrer) from = new URL(document.referrer).hostname;
+          var add = new URLSearchParams();
+          if (from) add.set('from', from.slice(0, 80));
+          if (campaign) add.set('campaign', campaign.slice(0, 80));
+          add.set('page', location.pathname.slice(0, 120));
+          document.querySelectorAll('a[href="https://affiliates.leadsplease.com/signup"]').forEach(function (a) { a.href += '?' + add; });
+        } catch (e) { /* the plain link still works */ }
+      })();
+    </script>
+</body>
+</html>
