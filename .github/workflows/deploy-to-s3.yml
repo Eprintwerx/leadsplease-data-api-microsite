@@ -77,6 +77,10 @@ jobs:
             "s3://$S3_BUCKET/$KEY_PREFIX/index.html" \
             --cache-control 'no-store, no-cache, must-revalidate, max-age=0' \
             --content-type 'text/html; charset=utf-8'
+          aws s3 cp dist/features/index.html \
+            "s3://$S3_BUCKET/$KEY_PREFIX/features/index.html" \
+            --cache-control 'no-store, no-cache, must-revalidate, max-age=0' \
+            --content-type 'text/html; charset=utf-8'
           aws s3 cp dist/manual/index.html \
             "s3://$S3_BUCKET/$KEY_PREFIX/manual/index.html" \
             --cache-control 'no-store, no-cache, must-revalidate, max-age=0' \

@@ -39,6 +39,29 @@ The LeadsPlease Data API ships the AUDIENCE LAYER. Print-and-mail APIs (Lob, Pos
 - newhomeowner (people who closed on a home; daily loads)
 - newmover (people who relocated; daily loads)
 
+## Features (full list: https://www.leadsplease.com/data-api/features)
+- Self-registration: Create a free Test account online: confirm your email, tell us about your company, choose a password. No sales call and no credit card. Test accounts stay on for 14 days, and buying credits keeps yours on.
+- Go Live by yourself: Buy prepaid credits by card when you are ready. Live access then switches on automatically. No subscription.
+- One API, four databases: Consumers, businesses, new homeowners and new movers, all with the same requests and the same sign-in.
+- Open specification: A live OpenAPI specification and Swagger page that you can read, try and generate code from.
+- ZIP + carrier route: Target the exact USPS mail-carrier routes you want to saturate, such as 85251-C002.
+- Radius that finds your number: Give a center and the number of records you want, for example 5,000. The API answers with the radius that holds them.
+- Draw your own areas: Send one or several drawn areas in a single request: sales territories, store catchments, farm areas.
+- Several locations at once: Combine many radiuses in one count, such as every branch of a chain.
+- Street by street: Select named streets, alongside ZIP, city, county and state.
+- This OR that: Combine filters with OR as well as AND: planning to move or planning to sell, in one list with no duplicates to clean up.
+- Mail, email and phone: Choose the contact details you need with each request, on all four databases.
+- Email and phone where available: Keep the whole mailing audience and add an email or phone wherever we have one. The count shows how many of each before you buy.
+- Count first: See how many records match before you order.
+- Price by request: Ask the API for the price of any quantity, so you can show it inside your own product.
+- Preview the records: See sample rows and every column, with names and addresses masked.
+- Links that AI assistants can read: Turn a saved search into a web address showing its count, ready to share or for ChatGPT and other assistants to open.
+- Area income profile: Household income bands around any point on the map.
+- No accidental double orders: Send an Idempotency-Key with each purchase. If your connection drops and you retry, you get the first list back, not a second charge.
+- Subscriptions: Save a search once and receive newly loaded new homeowners and new movers by email, never the same record twice.
+- List aggregation: Merge several lists into one file with duplicates removed.
+- Intent data types: Planning to move (intent_to_move_score: Red Hot, Medium Hot, Long Term); Preparing to sell a home (sell_a_home_score: Ready to List, Actively Preparing, Early Research); Looking to buy a home (buy_a_home_score: Ready to Buy, Actively Shopping, Early Research); Planning to renovate (renovate_score: Ready to Start, Actively Planning, Early Research); Medicare Supplement (intent_to_medicare_score: Ready to Enroll, In Market, Researching, Plan Switchers); Getting ready to retire (retirement_readiness_score: Ready to Act, Actively Planning, Early Research)
+
 ## Intent Data overlay (Q3 2026 GA — early access open now)
 LeadsPlease Intent Data is a unique data layer that identifies the 2–5% of any audience actively in-market for a specific category, compiled from anonymized search behavior, content engagement, transaction patterns, life-event triggers, connected-TV exposure, and geo-fence signals. Layered on demographic + geographic targeting it lifts direct-mail response rates from a typical 0.5–1.5% to 5–12% (5–10× improvement). Intent-overlay lists also sell at 30–60% premium prices. Surfaces as additional demographic codes on the existing Criteria object (e.g. intent_category=auto_in_market_30d, kitchen_remodel_60d, crm_evaluation_60d). Email tech@leadsplease.com for waitlist.
 
