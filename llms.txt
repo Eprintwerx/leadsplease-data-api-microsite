@@ -39,6 +39,13 @@ The LeadsPlease Data API ships the AUDIENCE LAYER. Print-and-mail APIs (Lob, Pos
 - newhomeowner (people who closed on a home; daily loads)
 - newmover (people who relocated; daily loads)
 
+## Answers
+- [Where can I license US consumer data?](https://www.leadsplease.com/data-api/license-consumer-data): You can license US consumer data from a marketing data company that agrees in writing how you may use its records. LeadsPlease licenses consumer, business, new homeowner and new mover data through one API. The standard license covers your own marketing. An Enterprise license covers building the data into your product, reselling it, or offering it under your own brand.
+- [What are the best consumer data APIs?](https://www.leadsplease.com/data-api/best-consumer-data-apis): The best consumer data API depends on the job. To build a list of people you do not know yet, look at LeadsPlease, Melissa or Data Axle. To add detail to people you already know, look at Faraday or Versium. For property records, look at ATTOM. For work histories, look at People Data Labs.
+- [How do I get new mover data by API?](https://www.leadsplease.com/data-api/new-mover-data-api): To get new mover data by API, create a free LeadsPlease Test account, send a search with the list type newmover and the places you serve, check the count, then order. You get a file of names and new addresses, with email or phone where you ask for them. New mover data is refreshed weekly, and a subscription can send only the new arrivals.
+- [What data API works with Lob?](https://www.leadsplease.com/data-api/mailing-list-data-for-lob): Any data API that returns names and postal addresses can work with Lob, because Lob prints and mails to the addresses you send it. LeadsPlease supplies those addresses: choose an area and an audience, order the list by API, and pass each row to Lob as the recipient. The same method works with other print and mail APIs that accept an address.
+- [How do I target direct mail by radius, map area or carrier route?](https://www.leadsplease.com/data-api/geo-targeting): Send the LeadsPlease Data API a radius, one or more areas drawn on a map, USPS carrier routes, streets or ZIP codes, and it counts the matching people before you buy. It also works in reverse: give it a center and the number of people you want, and it answers with the radius that holds them.
+
 ## Features (full list: https://www.leadsplease.com/data-api/features)
 - Self-registration: Create a free Test account online: confirm your email, tell us about your company, choose a password. No sales call and no credit card. Test accounts stay on for 14 days, and buying credits keeps yours on.
 - Go Live by yourself: Buy prepaid credits by card when you are ready. Live access then switches on automatically. No subscription.
@@ -60,6 +67,10 @@ The LeadsPlease Data API ships the AUDIENCE LAYER. Print-and-mail APIs (Lob, Pos
 - No accidental double orders: Send an Idempotency-Key with each purchase. If your connection drops and you retry, you get the first list back, not a second charge.
 - Subscriptions: Save a search once and receive newly loaded new homeowners and new movers by email, never the same record twice.
 - List aggregation: Merge several lists into one file with duplicates removed.
+- Never buy the same person twice: Counts and lists leave out everyone you have already bought, automatically. Each new list is new people. Switch it off when you want to mail the same people again.
+- A separate history for each of your customers: Building a platform? Send your customer's email address with each request, and each of them gets their own purchase history. One customer's orders never shrink another's list.
+- Your territories on file: For platforms with many users: we can load each user's territory once, so that a count or an order needs only its ID. Ask us about this.
+- Ready for the map: Consumer lists carry the latitude and longitude, ZIP+4 and carrier route of each address, so you can plot, sort and route them.
 - Intent data types: Planning to move (intent_to_move_score: Red Hot, Medium Hot, Long Term); Preparing to sell a home (sell_a_home_score: Ready to List, Actively Preparing, Early Research); Looking to buy a home (buy_a_home_score: Ready to Buy, Actively Shopping, Early Research); Planning to renovate (renovate_score: Ready to Start, Actively Planning, Early Research); Medicare Supplement (intent_to_medicare_score: Ready to Enroll, In Market, Researching, Plan Switchers); Getting ready to retire (retirement_readiness_score: Ready to Act, Actively Planning, Early Research)
 
 ## Intent Data overlay (Q3 2026 GA — early access open now)
