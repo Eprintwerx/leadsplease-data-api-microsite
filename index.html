@@ -1604,6 +1604,21 @@ access_token = r.json()[<span class="s">"accessToken"</span>]</pre>
       <p style="font-size:14.5px;color:#5d5e60;margin:0 0 22px;line-height:1.7;">One signup unlocks the <strong>Test</strong> version of every product &mdash; the Data API, the DataWidget&reg; and the MCP. We email your affiliate code and key in under a minute. No credit card required.</p>
       <a href="https://affiliates.leadsplease.com/signup" style="display:inline-block;background:#ff6633;color:#fff;font-size:15px;font-weight:700;padding:14px 32px;border-radius:10px;text-decoration:none;">Create my free account &rarr;</a>
     </div>
+    <script>
+      // The sign-up link says which site brought this visitor (ChatGPT, Google, ...) and which page they were on.
+      // Only a site name and our own page path are passed on. If anything fails, the link stays as it is.
+      (function () {
+        try {
+          var q = new URLSearchParams(location.search), from = q.get('utm_source') || '', campaign = q.get('utm_campaign') || '';
+          if (!from && document.referrer) from = new URL(document.referrer).hostname;
+          var add = new URLSearchParams();
+          if (from) add.set('from', from.slice(0, 80));
+          if (campaign) add.set('campaign', campaign.slice(0, 80));
+          add.set('page', location.pathname.slice(0, 120));
+          document.querySelectorAll('a[href="https://affiliates.leadsplease.com/signup"]').forEach(function (a) { a.href += '?' + add; });
+        } catch (e) { /* the plain link still works */ }
+      })();
+    </script>
 
     <div class="in-section" id="ak-smoke">
       <h3>30-second smoke test (TEST environment)</h3>
